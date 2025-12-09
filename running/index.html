@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dragon Ball Z Fan Page</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css">
+	<script src="js/mobile.js" type="text/javascript"></script>
+</head>
+
+<body>
+	<div id="page">
+		<div id="header">
+			<div id="navigation">
+				<span id="mobile-navigation">&nbsp;</span>
+
+				<ul id="menu">
+					<li class="selected"><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li>
+						<a href="running.html">Characters</a>
+						<ul>
+							<li><a href="runningsinglepost.html">Character Details</a></li>
+			</div>
+		</div>
+
+		<div id="body" class="home">
+
+			<!-- Required: Link to ORIGINAL TEMPLATE -->
+			<div class="template-link">
+				<p>
+					Original template:
+					<a href="https://freewebsitetemplates.com/preview/running/index.html" target="_blank">
+						 Template by FreeWebsiteTemplates.com
+					</a>
+				</p>
+			</div>
+
+			<div class="header">
+				<div>
+					<h1>DRAGON<br>BALL Z</h1>
+
+					<!-- Welcome Message -->
+					<p id="welcome-message"></p>
+
+					<span>
+						<a href="about.html" class="email">About This Site</a>
+						<a href="running.html" class="signup">Team</a>
+					</span>
+					
+
+
+
+
+					<!-- Replace runner.png with a DBZ image -->
+					<img src="images/dragonball.jpg" class="dbz image">
+				</div>
+			</div>
+
+			<div class="body">
+				<div>
+					<h1>WHY I LOVE DRAGON BALL Z</h1>
+
+					<p>
+						Dragon Ball Z is my favorite anime because of its powerful transformations,
+						intense battles, and unforgettable characters like Goku, Vegeta, and Gohan.
+						The show motivates me, makes me laugh, and keeps me excited every time I rewatch it.
+					</p>
+
+					<!-- JS Feature: Fan Power Level -->
+					<div class="dbz-box">
+						<h2>Check Your Power Level</h2>
+						<p>Click below and enter a number to see your DBZ fan power.</p>
+						<button onclick="checkFanPower()">Check Power</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<div>
+				<div class="connect">
+					<a class="twitter">twitter</a>
+					<a class="facebook">facebook</a>
+					<a class="googleplus">googleplus</a>
+					<a class="pinterest">pinterest</a>
+				</div>
+
+				<p>
+					&copy; 2025 Dragon Ball Z Fan Page |
+					Student ID: 25224514 | Name: Vishal Bora
+				</p>
+			</div>
+		</div>
+	</div>
+
+
+	<!-- ==================== JAVASCRIPT ==================== -->
+	<script>
+		// Welcome Message
+		function showWelcomeMessage() {
+    alert("Hello professor, this is my DBZ World.");
+}
+
+		// Power Level Function
+		function checkFanPower() {
+    var power = prompt("Enter any number:");
+    alert("Your number is: " + power);
+}
+
+		window.onload = showWelcomeMessage;
+	</script>
+
+</body>
+</html>
